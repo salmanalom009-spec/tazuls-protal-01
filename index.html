@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T@ZUL'S CARE | Student Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow glow-one"></div>
+  <div class="bg-glow glow-two"></div>
+
+  <header class="site-header">
+    <div class="brand" onclick="showHome()">
+      <div class="brand-mark">TC</div>
+      <div>
+        <h1 id="siteTitle">T@ZUL'S CARE</h1>
+        <p>Smart Education & Student Portal</p>
+      </div>
+    </div>
+
+    <button class="menu-toggle" onclick="toggleMobileMenu()">☰</button>
+
+    <nav id="mainNav">
+      <button onclick="showHome()">Home</button>
+      <button onclick="scrollToSection('features')">Features</button>
+      <button onclick="showLogin('student')">Student Login</button>
+      <button onclick="showLogin('admin')">Admin Login</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- App content loads from app.js -->
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> T@ZUL'S CARE. Designed for modern educational management.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
